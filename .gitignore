@@ -13,6 +13,9 @@ venv/
 images/
 *.md
 
+# But don't ignore the README
+!README.md
+
 # IDE
 .vscode/
 .idea/
